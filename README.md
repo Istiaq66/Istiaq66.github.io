@@ -1,8 +1,8 @@
 # istiaq66.github.io (root)
 
-Domain-root files only. The IS-TECH site lives in the
-[ISTECH](https://github.com/Istiaq66/ISTECH) repo at
-https://istiaq66.github.io/ISTECH/.
+Domain-root files only. The IS-TECH site (repo
+[ISTECH](https://github.com/Istiaq66/ISTECH)) is on Netlify at
+https://istech.netlify.app/.
 
 | File | Why it must be at the root |
 |---|---|
